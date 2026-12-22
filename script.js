@@ -1,0 +1,5 @@
+// Small interaction for the workshop project.
+document.addEventListener('DOMContentLoaded', () => {
+  const year = document.querySelector('#year');
+  if (year) year.textContent = new Date().getFullYear();
+});

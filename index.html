@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A small website built during a Git and GitHub workshop.">
+  <title>GitHub Workshop | Learn, Build, Collaborate | by saja salagiden</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="GitHub Workshop home"><span class="brand-mark">GH</span> GitHub Workshop</a>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="about.html">About</a>
+      <a href="#activities">Activities</a>
+    </nav>
+    <a class="header-cta" href="#activities">Start learning <span aria-hidden="true">→</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> A hands-on developer workshop</p>
+        <h1>Build together.<br><span>Track every change.</span></h1>
+        <p class="hero-text">Learn the Git workflow, publish your first project on GitHub, and collaborate with confidence.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#activities">Explore the workshop <span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="about.html">Meet the team</a>
+        </div>
+        <div class="hero-note"><span class="avatar-stack"><b>S</b><b>A</b><b>G</b></span><span>Made for curious beginners</span></div>
+      </div>
+      <div class="terminal-card" aria-label="Example Git workflow">
+        <div class="terminal-top"><div class="window-dots"><i></i><i></i><i></i></div><span>~/github-workshop</span><span class="terminal-branch">⑂ main</span></div>
+        <div class="terminal-body">
+          <p><span class="prompt">$</span> git status</p>
+          <p class="terminal-muted">On branch <em>main</em></p>
+          <p class="terminal-muted">Changes ready to be saved</p>
+          <p><span class="prompt">$</span> git add .</p>
+          <p><span class="prompt">$</span> git commit -m <span class="code-string">"Add my first idea"</span></p>
+          <div class="commit-success"><span>✓</span> Your work is now in the project history.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Workshop highlights">
+      <div><strong>01</strong><span>Project, built together</span></div>
+      <div><strong>Git</strong><span>Track changes locally</span></div>
+      <div><strong>GitHub</strong><span>Share and collaborate</span></div>
+    </section>
+
+    <section class="section" id="activities">
+      <div class="section-heading"><div><p class="eyebrow">THE WORKFLOW</p><h2>Small steps. Real progress.</h2></div><p>Every feature starts with an idea and becomes part of a shared project.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card"><span class="feature-icon icon-green">⌘</span><p class="card-label">01 / TRACK</p><h3>Know what changed</h3><p>See which files changed and review the exact lines before saving a snapshot.</p><code>git status · git diff</code></article>
+        <article class="feature-card"><span class="feature-icon icon-blue">◉</span><p class="card-label">02 / SAVE</p><h3>Keep a useful history</h3><p>Stage the work you want, then record it with a clear commit message.</p><code>git add · git commit</code></article>
+        <article class="feature-card"><span class="feature-icon icon-orange">⑂</span><p class="card-label">03 / COLLABORATE</p><h3>Build on a branch</h3><p>Try a feature on its own branch, share it, and ask teammates to review it.</p><code>branch · pull request</code></article>
+      </div>
+    </section>
+
+    <section class="callout" id="about">
+      <div><p class="eyebrow">YOUR NEXT STEP</p><h2>One project. Many ways to contribute.</h2><p>Use this starter website to practise Git commands, branches, pull requests, and the VS Code Source Control panel.</p></div>
+      <a class="button button-primary" href="about.html">See the project <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark">GH</span> GitHub Workshop</a><p>Learning in public, one commit at a time.</p><span>© <span id="year">2026</span> Workshop project</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
